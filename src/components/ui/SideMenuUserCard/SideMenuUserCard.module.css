@@ -1,0 +1,14 @@
+/* Additional custom styles if needed beyond Tailwind */
+/* This file is optional and can be used for complex animations or styles */
+
+.sideMenuUserCard {
+  /* Custom styles can be added here if needed */
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  .sideMenuUserCard {
+    /* Mobile-specific styles if needed */
+  }
+}
+
